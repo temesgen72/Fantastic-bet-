@@ -1,0 +1,6 @@
+{
+  "name": "Fantastic Bet",
+  "description": "Fantastic Bet is a dark-mode mini-casino and arcade betting experience featuring provably fair Crash, Fast Keno, Live Bingo, Plinko, Roulette, and Ethiopian-themed slots with a SHA-256 hash-chained cryptographic ledger for CBE Birr, CBE Bank, and M-Pesa transaction management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

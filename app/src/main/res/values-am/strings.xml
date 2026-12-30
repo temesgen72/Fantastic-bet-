@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">ፋንታስቲክ ቤት</string>
+    <string name="brand_wordmark">FANTASTIC</string>
+    <string name="brand_badge">BET</string>
+    <string name="currency_code">ብር</string>
+    <string name="currency_symbol">ብር</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_lobby">ጨዋታዎች</string>
+    <string name="nav_promotions">ሽልማቶች</string>
+    <string name="nav_deposit">ተቀማጭ</string>
+    <string name="nav_invite">ጋብዝ</string>
+    <string name="nav_profile">መገለጫ</string>
+
+    <!-- Payment Rails -->
+    <string name="rail_cbe_birr">ሲቢኢ ብር</string>
+    <string name="rail_cbe_bank">የኢትዮጵያ ንግድ ባንክ</string>
+    <string name="rail_mpesa">ኤም-ፔሳ</string>
+    <string name="rail_telebirr">ቴሌብር</string>
+    <string name="account_holder_name">TEMESGEN TEREFE</string>
+    <string name="account_holder_telebirr">SHIMELES DEMISE</string>
+    <string name="account_cbe_birr">0911725751</string>
+    <string name="account_cbe_bank">1000328267113</string>
+    <string name="account_mpesa">0717725751</string>
+    <string name="account_telebirr">0910845986</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_brand_logo">የፋንታስቲክ ቤት አርማ</string>
+    <string name="cd_toggle_balance">ቀሪ ሂሳብ አሳይ ወይም ደብቅ</string>
+    <string name="cd_copy_account">የሂሳብ ቁጥር ቅዳ</string>
+    <string name="cd_favorite_game">ተወዳጅ ጨዋታ ምረጥ</string>
+    <string name="cd_close_screen">ገጹን ዝጋ</string>
+    <string name="cd_verify_chain">የክሪፕቶ መዝገብ ትክክለኛነት አረጋግጥ</string>
+    <string name="cd_hero_banner">የፋንታስቲክ ቤት ዋና ባነር</string>
+</resources>

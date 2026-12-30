@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Fantastic Bet</string>
+    <string name="brand_wordmark">FANTASTIC</string>
+    <string name="brand_badge">BET</string>
+    <string name="currency_code">ETB</string>
+    <string name="currency_symbol">Br</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_lobby">Lobby</string>
+    <string name="nav_promotions">Promotions</string>
+    <string name="nav_deposit">Deposit</string>
+    <string name="nav_invite">Invite</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Payment Rails -->
+    <string name="rail_cbe_birr">CBE Birr</string>
+    <string name="rail_cbe_bank">CBE Bank</string>
+    <string name="rail_mpesa">M-Pesa</string>
+    <string name="rail_telebirr">Telebirr</string>
+    <string name="account_holder_name">TEMESGEN TEREFE</string>
+    <string name="account_holder_telebirr">SHIMELES DEMISE</string>
+    <string name="account_cbe_birr">0911725751</string>
+    <string name="account_cbe_bank">1000328267113</string>
+    <string name="account_mpesa">0717725751</string>
+    <string name="account_telebirr">0910845986</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_brand_logo">Fantastic Bet emblem</string>
+    <string name="cd_toggle_balance">Toggle balance visibility</string>
+    <string name="cd_copy_account">Copy account number</string>
+    <string name="cd_favorite_game">Toggle favorite game</string>
+    <string name="cd_close_screen">Close screen</string>
+    <string name="cd_verify_chain">Verify cryptographic ledger integrity</string>
+    <string name="cd_hero_banner">Fantastic Bet featured arena banner</string>
+</resources>
